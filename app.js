@@ -91,7 +91,10 @@ function rose(){let o="",c="";
     if(v>=1)o+='<circle cx="200" cy="7" r="4" fill="var(--dot,#ff7a63)"/>';o+='</g>'}
   const t=total(who),p=t/N*100;
   return`<svg viewBox="0 0 400 400" role="img" aria-label="Rosace des 60 hizb, ${pct(t,N)} % du Coran appris"><defs>${c}</defs>${o}<circle cx="200" cy="200" r="88" fill="none" stroke="#ffffff59" stroke-width="2"/><text x="200" y="208" text-anchor="middle" fill="#fff" font-family="Reem Kufi,Figtree,sans-serif" font-weight="600" font-size="48">${p.toLocaleString('fr-FR',{maximumFractionDigits:p<10?1:0})} %</text><text x="200" y="236" text-anchor="middle" fill="#fff" font-size="20">du Coran</text></svg>`}
-function head(){document.body.dataset.p=who;
+// La barre du haut du téléphone suit la couleur du profil
+const tint=()=>$('meta[name=theme-color]').setAttribute('content',getComputedStyle(document.body).getPropertyValue('--band').trim());
+matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change',tint);
+function head(){document.body.dataset.p=who;tint();
   $('#who').innerHTML=Object.keys(P).map(p=>`<button id="p-${p}" data-act="who" data-p="${p}" aria-pressed="${p===who}"><b>${esc(P[p])}</b><span>${ready?pl(total(p),'verset'):'…'}</span></button>`).join('');
   $('#rose').innerHTML=rose();
   const s=S.filter((_,i)=>full(i+1)).length,h=range(1,60).filter(x=>hzc(x)===HZ[x-1].len).length;
