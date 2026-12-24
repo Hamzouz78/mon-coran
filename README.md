@@ -1,6 +1,6 @@
 # Mon Coran, pas à pas
 
-Application web pour suivre la mémorisation du Coran : 60 hizb, 114 sourates, versets, révisions espacées, deux profils.
+Application web pour suivre la mémorisation du Coran : 60 hizb, 114 sourates, versets, révisions espacées, un à quatre profils.
 
 - Site statique, sans serveur ni compte, sans statistiques et sans service tiers.
 - Les prénoms et les progrès restent dans le navigateur de chaque appareil. Ils ne sont jamais envoyés ni présents dans ce dépôt.
