@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Mon Coran, pas à pas</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#1b3f9c">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mon Coran">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/180.png"><link rel="icon" href="icons/192.png">
+<link rel="stylesheet" href="style.css"></head>
+<body data-p="p1" class="wait">
+<header class="band"><div class="w">
+<h1>Mon Coran, pas à pas</h1>
+<div class="who" id="who" role="group" aria-label="Profil"></div>
+<div class="hero"><div id="rose"></div><div class="nums" id="nums"></div></div>
+</div></header>
+<nav aria-label="Vues"><div class="w"><a href="#aujourdhui">Aujourd’hui</a><a href="#sourates">Sourates</a><a href="#hizb">Hizb</a><a href="#progres">Progrès</a></div></nav>
+<div class="w"><main><div id="msg" role="status"></div><div id="view"></div>
+<footer>Texte arabe : lecture Hafs, orthographe uthmani du mushaf de Médine. L’appli suit l’apprentissage ; elle ne corrige pas la récitation, à faire écouter à un enseignant. Données du texte : <a href="https://github.com/risan/quran-json" style="color:inherit" rel="noreferrer">quran-json</a> (CC BY 4.0), encodage adapté.</footer></main></div>
+<div id="toast" role="status" hidden><span></span><button id="undo">Annuler</button></div>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<script src="app.js"></script>
+</body></html>
